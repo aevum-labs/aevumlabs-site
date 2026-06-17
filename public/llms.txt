@@ -1,10 +1,10 @@
 # Aevum Labs
 
-> A solo engineering lab building open-source infrastructure for AI accountability, provenance, and governance.
+> A solo, independent open-source lab, driven by curiosity.
 
 ## Projects
 
-- [Aevum](https://aevum.build): The black box for AI agents. Cryptographic audit trails, consent-checked data access, and verifiable decision records. Ed25519 sigchain, Cedar ABAC policy engine, OpenTelemetry GenAI instrumentation. EU AI Act Article 12 aligned. MIT open source.
+- [Aevum](https://aevum.build): The black box for AI agents. Cryptographic audit trails, consent-checked data access, and verifiable decision records. Ed25519 sigchain, Cedar ABAC policy engine, OpenTelemetry GenAI instrumentation. EU AI Act Article 12 aligned. Apache-2.0 licensed.
 - [ONTO](https://github.com/aevum-labs): Open ontology infrastructure for AI systems. Details forthcoming.
 - [Verity](https://github.com/aevum-labs): Verifiable memory layer for AI agents. Details forthcoming.
 
